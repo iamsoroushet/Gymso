@@ -27,7 +27,7 @@
     [hidden]{display:none!important}
     .workoutprogress{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;padding:0 0 16px;scroll-margin-top:20px}.workoutprogress .eyebrow{margin:0}.workoutqueue{border-top:1px solid var(--line);padding:22px 0}.workoutqueue h3{font-size:1rem;margin-bottom:12px}.workoutqueue h3 span{color:var(--muted);font-size:.8rem;font-weight:400;margin-left:6px}.workoutlist{display:grid;gap:8px;min-width:0}.workoutitem{width:100%;min-width:0;min-height:64px;display:grid;grid-template-columns:28px minmax(0,1fr) 20px;gap:10px;align-items:center;text-align:left;border:1px solid var(--line);border-radius:12px;background:#fff;padding:13px}.workoutitem>span{min-width:0}.workoutitem strong,.workoutitem small{display:block;overflow-wrap:anywhere}.workoutitem strong{font-size:.95rem;line-height:1.25}.workoutitem small{color:var(--muted);font-size:.78rem;line-height:1.4;margin-top:4px}.workoutitem[aria-current=true]{border-color:var(--ink);background:var(--soft)}.workoutitemmark{font-size:.9rem;text-align:center}.exercisereview{margin-top:18px;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--soft)}.exercisereview p{font-size:.85rem;line-height:1.45}.reviewactions{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;margin-top:12px}.exercisecompletion{margin-top:18px}.exercisecompletion .status{text-align:left;line-height:1.4}.setrow input[readonly],.notefield textarea[readonly]{background:var(--soft);color:var(--muted)}.setrow .done:disabled{opacity:1;cursor:default}.workoutalldone{border:1px solid var(--line);border-radius:14px;padding:24px 20px;margin-bottom:24px}.workoutalldone h3{font-size:1.45rem;letter-spacing:-.025em;margin-bottom:8px}.workoutalldone .muted{line-height:1.5}
     .detail{border-top:1px solid var(--line);padding-top:22px}.detailhead{display:flex;justify-content:space-between;gap:18px}.detailhead>div{min-width:0}.detailactions{display:flex;align-items:flex-start;gap:12px}.ordercontrols{display:grid;grid-template-columns:1fr 1fr auto;gap:8px;padding:0 0 18px}.toolbutton{min-height:44px;border:1px solid var(--ink);border-radius:10px;background:#fff;padding:9px 12px;font-size:.8rem;font-weight:700}.toolbutton.danger{color:#a11;border-color:#a11}.text,.icon,.timer{min-height:44px}.icon{min-width:44px}
-    .stage{margin:20px 0 26px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);height:clamp(300px,65vh,680px);height:clamp(300px,65dvh,680px);min-width:0;min-height:0;padding:16px;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);place-items:center;overflow:hidden}.stage svg{width:min(100%,560px);max-height:100%}.stage img{display:block;width:100%;height:100%;min-width:0;min-height:0;object-fit:scale-down;object-position:center;background:#fff}
+    .stage{margin:20px 0 26px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);height:clamp(300px,65vh,680px);height:clamp(300px,65dvh,680px);min-width:0;min-height:0;padding:16px;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);place-items:center;overflow:hidden}.stage>svg{width:min(100%,560px);max-height:100%}.stage img{display:block;width:100%;height:100%;min-width:0;min-height:0;object-fit:scale-down;object-position:center;background:#fff}
     .block{border-top:1px solid var(--line);padding:20px 0}.lastset{padding:10px 0;border-top:1px solid var(--line);font-size:1.02rem}.lastset:first-child{border-top:0}.notesgrid{display:grid;gap:18px}.notefield{display:grid;gap:8px}.notefield span{font-size:.7rem;letter-spacing:.11em;font-weight:700}.notefield textarea{width:100%;min-height:88px;resize:vertical;border:1px solid #bdbdbd;border-radius:12px;padding:12px;line-height:1.4;background:#fff}.notefield textarea:focus{outline:2px solid var(--ink);outline-offset:1px}.notesaved{text-align:left;margin-top:8px}.historynote{margin-top:9px;color:var(--muted);font-size:.82rem;line-height:1.4}
     .thead,.setrow{display:grid;grid-template-columns:42px 1fr 1fr 84px;gap:10px;align-items:center}.thead.weightedtime,.setrow.weightedtime{grid-template-columns:42px 1fr 1fr 1fr 84px}.thead{font-size:.67rem;letter-spacing:.11em;font-weight:700;padding-bottom:8px}.thead span:last-child{text-align:center}.setrow{border-top:1px solid var(--line);padding:10px 0}
     .setrow input{width:100%;border:1px solid #bdbdbd;border-radius:10px;padding:10px 8px;text-align:center;font-size:1.05rem;background:#fff}.setrow input:focus{outline:2px solid var(--ink);outline-offset:1px}.setfield{min-width:0;display:grid;gap:5px}.setfieldunit{font-size:.65rem;letter-spacing:.08em;color:var(--muted);text-align:center}.sethint{font-size:.8rem;line-height:1.4;color:var(--muted);margin-bottom:12px}
@@ -38,7 +38,7 @@
     nav{position:fixed;left:50%;bottom:0;transform:translateX(-50%);width:min(100%,760px);display:grid;grid-template-columns:repeat(4,1fr);background:rgba(255,255,255,.96);border-top:1px solid var(--line);padding:8px 10px calc(8px + env(safe-area-inset-bottom));backdrop-filter:blur(12px)}
     .nav{position:relative;min-width:0;min-height:44px;border:0;background:transparent;color:var(--muted);padding:0 6px;font-size:.67rem;letter-spacing:.07em;font-weight:700;display:grid;place-items:center}.nav.active{color:var(--ink)}.nav.active:after{content:"";position:absolute;left:22%;right:22%;bottom:2px;height:2px;border-radius:999px;background:var(--ink)}
     .search{display:grid;gap:7px;margin-bottom:20px}.search span{font-size:.68rem;letter-spacing:.11em;font-weight:700}.search input{border:0;border-bottom:1px solid var(--ink);padding:12px 0;outline:none;font-size:1.02rem}
-    .list{border-top:1px solid var(--line)}.exercisegroup+.exercisegroup{margin-top:20px}.categoryheading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;background:var(--soft);border-bottom:1px solid var(--line);padding:12px 10px;font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;font-weight:700}.categoryheading span{color:var(--muted);font-size:.68rem;letter-spacing:0;text-transform:none;font-weight:400}.exercise{width:100%;display:grid;grid-template-columns:72px minmax(0,1fr) 24px;gap:14px;align-items:center;text-align:left;border:0;border-bottom:1px solid var(--line);background:#fff;padding:14px 0}.exercise>span{min-width:0}.thumb{width:72px;height:108px;padding:4px;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);place-items:center;overflow:hidden}.thumb svg{width:100%;height:100%}.thumb img{display:block;width:100%;height:100%;min-width:0;min-height:0;object-fit:contain;object-position:center;background:#fff}.exercise h4{font-size:1rem;margin-bottom:5px;overflow-wrap:anywhere}.exercise p{color:var(--muted);font-size:.82rem;overflow-wrap:anywhere}
+    .list{border-top:1px solid var(--line)}.exercisegroup+.exercisegroup{margin-top:20px}.categoryheading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;background:var(--soft);border-bottom:1px solid var(--line);padding:12px 10px;font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;font-weight:700}.categoryheading span{color:var(--muted);font-size:.68rem;letter-spacing:0;text-transform:none;font-weight:400}.exercise{width:100%;display:grid;grid-template-columns:72px minmax(0,1fr) 24px;gap:14px;align-items:center;text-align:left;border:0;border-bottom:1px solid var(--line);background:#fff;padding:14px 0}.exercise>span{min-width:0}.thumb{width:72px;height:108px;padding:4px;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);place-items:center;overflow:hidden}.thumb>svg{width:100%;height:100%}.thumb img{display:block;width:100%;height:100%;min-width:0;min-height:0;object-fit:contain;object-position:center;background:#fff}.exercise h4{font-size:1rem;margin-bottom:5px;overflow-wrap:anywhere}.exercise p{color:var(--muted);font-size:.82rem;overflow-wrap:anywhere}
     .history{padding:18px 0;border-bottom:1px solid var(--line)}.historyhead{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}.history h3{margin-bottom:6px}.history>p,.historyhead p{font-size:.85rem;color:var(--muted)}.historyactions{display:flex;align-items:flex-start;gap:8px;flex-shrink:0}.edithistory,.deleteworkout{min-height:44px;border:0;background:transparent;padding:10px 6px;text-decoration:underline;text-underline-offset:4px;font-size:.82rem;font-weight:600}.deleteworkout{color:#a11}.historyexercise{display:flex;justify-content:space-between;gap:16px;padding-top:12px;margin-top:12px;border-top:1px solid var(--line)}.historyexercise strong{font-size:.92rem}.historysets{color:var(--muted);font-size:.82rem;text-align:right}.progresspanel{border-top:1px solid var(--ink);padding:20px 0 26px}.progressselect{display:grid;gap:7px;margin-bottom:16px}.progressselect span{font-size:.68rem;letter-spacing:.11em;font-weight:700}.progressselect select{width:100%;min-height:44px;border:1px solid var(--ink);border-radius:10px;background:#fff;padding:11px}.chartblock{margin-top:18px;border-top:1px solid var(--line);padding-top:18px}.charthead{display:flex;justify-content:space-between;gap:14px;align-items:baseline}.charthead span{color:var(--muted);font-size:.76rem}.chart{position:relative;height:180px;margin-top:14px;border-left:1px solid var(--ink);border-bottom:1px solid var(--ink);overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;background-image:radial-gradient(circle,var(--line) 1px,transparent 1.5px);background-size:12px 12px}.plotcanvas{position:relative;height:100%;min-width:100%}.plotpoint{position:absolute;width:12px;height:12px;border:2px solid var(--ink);border-radius:50%;background:#fff;transform:translate(-50%,50%)}.plotpoint.latest{background:var(--ink)}.plotpoint:focus-visible{outline:2px solid var(--ink);outline-offset:3px}.plotdate{position:absolute;bottom:7px;transform:translateX(-50%);color:var(--muted);font-size:.58rem;white-space:nowrap}.trendempty p{color:var(--muted);font-size:.88rem;line-height:1.45}.chartempty{opacity:.72}
     .historyeditlist{display:grid;gap:16px}.historyeditexercise{min-width:0;border:1px solid var(--line);border-radius:12px;padding:14px}.historyeditexercisehead{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.historyeditexercisehead h3{min-width:0;flex:1;font-size:1.05rem;line-height:1.25;overflow-wrap:anywhere}.historyeditremove{min-height:44px;flex:0 0 auto;border:0;background:#fff;color:#a11;padding:8px 0 8px 8px;text-decoration:underline;text-underline-offset:4px;font-size:.78rem;font-weight:700}.historyeditnote{margin-top:12px}.historyeditnote textarea{min-height:72px}.historyeditsethead,.historyeditrow{display:grid;grid-template-columns:24px minmax(0,1fr) minmax(0,1fr) 44px;gap:6px;align-items:center}.historyeditsethead.weightedtime,.historyeditrow.weightedtime{grid-template-columns:24px minmax(0,1fr) minmax(0,1fr) minmax(0,1fr) 44px}.historyeditsethead{margin-top:14px;padding-bottom:6px;color:var(--muted);font-size:.62rem;letter-spacing:.08em;font-weight:700}.historyeditsethead span:not(:first-child){text-align:center}.historyeditrow{border-top:1px solid var(--line);padding:9px 0}.historyeditnumber{text-align:center;font-size:.78rem;color:var(--muted)}.historyeditrow input{width:100%;min-width:0;min-height:44px;border:1px solid #bdbdbd;border-radius:9px;padding:9px 4px;text-align:center;background:#fff}.historyeditrow input:focus{outline:2px solid var(--ink);outline-offset:1px}.historyeditdeleteset{width:44px;height:44px;border:0;border-radius:9px;background:#fff;color:#a11;font-size:1.35rem}.historyeditaddset{width:100%;min-height:44px;border:0;background:#fff;padding:10px 0 0;text-align:left;font-size:.82rem;font-weight:700}.historyaddexercise{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:end;margin-top:18px;padding-top:18px;border-top:1px solid var(--ink)}.historyaddexercise label{display:grid;gap:7px}.historyaddexercise label span{font-size:.68rem;letter-spacing:.11em;font-weight:700}.historyaddexercise select{width:100%;min-width:0;min-height:44px;border:1px solid var(--ink);border-radius:10px;background:#fff;padding:10px}.historyaddexercise button{min-height:44px;border:1px solid var(--ink);border-radius:10px;background:#fff;padding:10px 14px;font-weight:700}.historyeditempty{color:var(--muted);font-size:.82rem;line-height:1.4;padding:8px 0}.cancelbutton{min-height:44px;border:1px solid var(--ink);border-radius:12px;background:#fff;font-weight:700}
     .historyday{border-bottom:1px solid var(--line)}.historydate{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;padding:18px 2px;list-style:none;cursor:pointer;font-size:1.05rem;font-weight:650}.historydate::-webkit-details-marker{display:none}.historydate::marker{content:""}.historydate time{min-width:0;overflow-wrap:anywhere}.historychevron{flex:0 0 auto;font-size:1.4rem;line-height:1}.historyday[open] .historychevron{transform:rotate(90deg)}.historysessions{min-width:0;margin:0 0 16px 2px;padding:0 2px 0 12px;border-left:2px solid var(--line)}.historysessions .history:first-child{padding-top:4px}.historysessions .history:last-child{border-bottom:0}.historysessions .historyhead>div,.historysessions .historyexercise>div{min-width:0}.historysessions h3{font-size:1rem}.historysessions .deleteworkout{flex-shrink:0}.historysessions .historynote{white-space:pre-wrap;overflow-wrap:anywhere}
@@ -244,7 +244,7 @@
       <div><p id="exercisePreviewMeta" class="eyebrow"></p><h2 id="exercisePreviewName"></h2></div>
     </div>
     <div id="exercisePreviewSurface" class="exerciseviewimage">
-      <img id="exercisePreviewImage" src="" alt="" draggable="false">
+      <div id="exercisePreviewImage" style="width:100%;height:100%;min-height:0;min-width:0"></div>
     </div>
     <div class="exerciseviewaction">
       <div class="exerciseviewbrowse" role="group" aria-label="Browse exercises">
@@ -322,6 +322,120 @@
 </dialog>
 
 <script>
+const guides={
+ bench:[1024,1536,1142,"chest:front tri"],
+ incline:[1024,1536,1068,"upper:front tri"],
+ ohp:[1024,1536,1170,"front side:tri"],
+ lateral:[1024,1536,1117,"side:trap"],
+ pulldown:[1024,1536,1023,"lat:bi mid"],
+ cablerow:[1024,1536,1067,"mid lat:bi rear"],
+ row:[1024,1536,1073,"mid lat:bi rear"],
+ squat:[1024,1536,1070,"quad glute:ham erector"],
+ rdl:[1024,1536,1019,"ham glute:erector"],
+ legpress:[1024,1536,1110,"quad glute:ham"],
+ leveragesquatmachine:[1024,1536,1093,"quad glute:ham calf"],
+ dbbench:[1024,1535,1018,"chest:front tri"],
+ inclinebarbell:[1024,1536,1028,"upper:front tri"],
+ cablefly:[1024,1536,1110,"chest:front"],
+ singlearmrow:[1024,1536,1115,"lat mid:bi rear"],
+ chestsupportedrow:[1024,1536,984,"mid lat:bi rear"],
+ tricepsstraightbar:[1024,1536,1206,"tri:fore"],
+ tricepsvbar:[1024,1536,1199,"tri:fore"],
+ dumbbellcurl:[1024,1536,1129,"bi:fore"],
+ hammercurl:[1024,1536,1110,"fore bi:brach"],
+ facepull:[1024,1536,1068,"rear mid:trap"],
+ bulgariansplitsquat:[1024,1536,1139,"quad glute:ham"],
+ legextension:[1024,1536,1186,"quad:"],
+ lyinglegcurl:[1024,1536,1153,"ham:calf"],
+ machinehipthrust:[1024,1536,1149,"glute:ham"],
+ standingcalfraise:[1024,1536,1160,"calf:"],
+ seatedcalfraise:[1024,1536,1184,"soleus:calf"],
+ pecdeck:[1024,1536,1144,"chest:front"],
+ inclinechestpressmachine:[1024,1536,920,"upper:front tri"],
+ barbellgoodmorning:[1024,1536,966,"ham glute:erector"],
+ sumodeadlift:[1024,1536,901,"quad glute:inner"],
+ barbelldeadlift:[1024,1536,938,"glute ham:quad erector"],
+ straightarmpulldown:[1122,1402,804,"lat:tri"],
+ backextension:[1024,1536,1043,"erector:glute ham"],
+ arnoldpress:[1122,1402,714,"front side:tri"],
+ walkinglunge:[1024,1536,1107,"quad glute:ham"],
+ hipadductionmachine:[1024,1536,849,"inner:glute"],
+ machinelateralraise:[1024,1536,841,"side:trap"],
+ machineshoulderpress:[1024,1536,806,"front side:tri"],
+ ezbarbicepscurl:[1024,1536,945,"bi:fore"],
+ weightedmedicineballsitup:[1024,1536,1060,"abs:hip"],
+ hightolowplank:[1024,1536,951,"abs:tri front"],
+ deadbug:[1024,1536,954,"abs:hip"],
+ farmerswalk:[1024,1536,930,"fore trap:abs"],
+ shortbarcablebicepscurl:[1024,1536,880,"bi:fore"],
+ singlearmcabletricepspushdown:[1024,1536,957,"tri:fore"],
+ highplank:[1024,1536,998,"abs:front glute"],
+ plank:[1024,1536,958,"abs:front glute"],
+ elliptical:[1024,1536,1129,"quad glute:ham calf"],
+ cablecoretwist:[1024,1536,1098,"oblique:abs"],
+ lowerchestpressmachine:[1024,1536,1129,"lower:front tri"],
+ kettlebellsquat:[1024,1536,1082,"quad glute:ham abs"],
+ standingmachinelateralraise:[1024,1536,1171,"side:trap"],
+ reardeltpecdeck:[1024,1536,1156,"rear:mid"],
+ chestpressmachine:[1024,1536,1147,"chest:front tri"],
+ kneelingezbarwristcurlcombo:[1024,1536,1117,"fore:"],
+ russiantwist:[1024,1536,1098,"oblique:abs"],
+ standingezbarreversecurl:[1024,1536,944,"fore:bi"],
+ ezbaruprightrow:[1024,1536,904,"side trap:bi fore"],
+ onearmcablelateralraise:[1024,1536,1142,"side:trap"],
+ bentkneelyingtwist:[1024,1536,1033,"oblique:abs"],
+ straightbarbicepscurl:[1024,1536,974,"bi:fore"],
+ seatedlegcurlmachine:[1024,1536,949,"ham:calf"],
+};
+const muscleLabels={chest:"Chest",front:"Front delts",side:"Side delts",rear:"Rear delts",upper:"Upper chest",lower:"Lower chest",tri:"Triceps",bi:"Biceps",fore:"Forearms",brach:"Brachialis",lat:"Lats",trap:"Upper traps",mid:"Mid-back",erector:"Lower back",glute:"Glutes",ham:"Hamstrings",quad:"Quads",inner:"Adductors",hip:"Hip flexors",abs:"Abs",oblique:"Obliques",calf:"Calves",soleus:"Soleus"};
+// One mirrored half of each anatomy view. Paths share a centerline at x=0.
+const anatomy={
+ front:{
+ side:"M35 49Q55 51 52 77L46 72Q45 56 35 49Z",
+ front:"M24 49Q45 45 46 72L34 64Z",
+ upper:"M1 55Q15 48 25 51L35 66Q18 60 1 66Z",
+ lower:"M1 66Q18 60 35 66Q32 85 4 79L1 76Z",
+ bi:"M36 67L48 74Q52 90 45 104Q34 100 36 67Z",
+ brach:"M49 77Q55 97 48 108L44 103Q50 91 49 77Z",
+ fore:"M42 105L52 99Q62 109 64 140L57 142Q44 125 42 105Z",
+ abs:"M1 81L16 82L14 120L1 139Z",
+ oblique:"M17 82L32 76L27 122L15 129Z",
+ hip:"M27 122L34 142L13 152L4 145Z",
+ inner:"M4 149L16 153L9 196Q1 178 4 149Z",
+ quad:"M16 151L34 139Q42 167 31 200L21 211L9 199Z",
+ },
+ back:{
+ trap:"M11 31Q14 43 36 49L19 55L1 68L1 43Z",
+ rear:"M34 49Q53 48 52 76L36 68L25 55Z",
+ mid:"M1 70L19 55L34 69L10 89L1 94Z",
+ lat:"M11 90L35 69Q33 102 19 113L10 117Z",
+ erector:"M1 95L10 91L11 117L25 125L1 132Z",
+ tri:"M37 69L52 77L50 103Q34 104 37 69Z",
+ fore:"M42 105L52 99Q62 109 64 140L57 142Q44 125 42 105Z",
+ glute:"M1 135Q23 115 33 140L35 158Q15 169 1 155Z",
+ ham:"M4 159Q17 168 35 160L30 201L24 211L11 201Z"
+ }
+};
+function musclePanel(x){
+ const [primary,secondary]=guides[x.id][3].split(":").map(s=>s.split(" ").filter(Boolean));
+ const color=k=>primary.includes(k)?"#111":secondary.includes(k)?"#aaa":"white";
+ function body(view,cx){
+  const half='<path fill="white" d="M0 40L10 31Q11 42 33 48Q54 48 53 79L52 99Q62 110 65 140L71 153L69 168L63 166L59 153L55 157L55 144L41 111L34 89L28 110Q27 120 35 139Q42 164 32 205L31 218Q42 238 29 269L28 285L39 298L37 303L14 302L14 284L11 250L12 219L8 198L2 155L0 151"/>'+
+   Object.entries(anatomy[view]).map(([key,d])=>'<path fill="'+color(["upper","lower"].includes(key)&&primary.includes("chest")?"chest":key)+'" d="'+d+'"/>').join("")+
+   '<path fill="'+(view==="front"?"white":color("soleus"))+'" d="M13 221Q9 247 21 272L28 268L32 226Z"/><path fill="'+(view==="front"?"white":color("calf"))+'" d="M13 219L31 218Q39 246 26 253L20 249Q10 252 13 219Z"/>'+
+   (view==="front"?'<path d="M1 92H16M1 104H15M1 116H14M13 212Q21 222 30 211M16 152L25 181L21 207"/>':'<path d="M19 164L23 193L19 203M19 218L21 248"/>');
+  return '<g transform="translate('+cx+' 12)" stroke="#222" stroke-width="1.45" stroke-linejoin="round" fill="none">'+half+'<g transform="scale(-1 1)">'+half+'</g><path fill="white" d="M-15 16Q-16 1 0 1Q16 1 15 16Q13 38 0 39Q-13 38-15 16Z"/></g>'
+ }
+ function key(list,y,label,fill){
+  if(!list.length)return "";
+  return '<rect x="450" y="'+y+'" width="31" height="31" fill="'+fill+'"/><text x="499" y="'+(y+28)+'" font-size="35" font-weight="bold">'+label+' Muscles</text><text x="499" y="'+(y+70)+'" font-size="29">'+list.map(k=>muscleLabels[k]).join(" · ")+'</text>'
+ }
+ return body("front",135)+body("back",333)+key(primary,59,"Primary","#111")+key(secondary,190,"Secondary","#aaa")
+}
+function guideMarkup(x,decorative=false){
+ const [w,h,cut]=guides[x.id],scale=Math.min(1024/w,1080/cut),left=(1024-w*scale)/2;
+ return '<svg xmlns="http://www.w3.org/2000/svg" class="exerciseGuide" viewBox="0 0 1024 1440" width="100%" height="100%" '+(decorative?'aria-hidden="true"':'role="img" aria-label="'+x.name+' exercise guide"')+'><svg x="'+left+'" width="'+w*scale+'" y="'+(1080-cut*scale)/2+'" height="'+cut*scale+'" overflow="hidden" viewBox="0 0 '+w+' '+cut+'" preserveAspectRatio="xMidYMid meet"><image href="'+x.image+'" width="'+w+'" height="'+h+'"/></svg><g transform="translate(0 1090)" font-family="Arial,sans-serif"><path stroke="#111" stroke-width="2" d="M24 0H1000"/>'+musclePanel(x)+'</g></svg>'
+}
 const EX=[
 {id:"bench",name:"Bench Press",equipment:"Barbell",muscle:"Chest",image:"bench-press-v25.webp"},
 {id:"incline",name:"Incline Dumbbell Press",equipment:"Dumbbells",muscle:"Chest",image:"incline-dumbbell-press-v25.webp"},
@@ -618,10 +732,10 @@ function tick(){if(!restEnd)return;const remaining=Math.max(0,Math.ceil((restEnd
 function stopRestTimer(){clearInterval(timerInt);timerInt=null;restEnd=null;restAlerted=false;if($("timer"))renderTimerIdle()}
 function renderStage(x){
  cancelAnimationFrame(raf);
- $("stage").innerHTML=`<img src="${x.image}" alt="${x.name} exercise guide showing movement, primary muscles, and secondary muscles">`;
+ $("stage").innerHTML=guideMarkup(x);
 }
 function thumb(x){
- return `<img src="${x.image}" alt="" loading="lazy">`;
+ return guideMarkup(x,true);
 }
 function addToWorkout(id){
  const x=ex(id);if(!x)return false;
@@ -641,7 +755,7 @@ function openExercisePreview(id){
 function renderExercisePreview(){
  const x=ex(previewExerciseId);if(!x)return;const index=previewExerciseIds.indexOf(x.id),count=previewExerciseIds.length;
  $("exercisePreviewName").textContent=x.name;$("exercisePreviewMeta").textContent=`${x.equipment} · ${x.muscle}`.toUpperCase();
- $("exercisePreviewImage").src=x.image;$("exercisePreviewImage").alt=`${x.name} exercise guide showing movement, primary muscles, and secondary muscles`;
+ $("exercisePreviewImage").innerHTML=guideMarkup(x);
  const added=state.workout.includes(x.id);$("addPreviewExercise").textContent=added?"Open in today's workout":"Add to today's workout";
  $("exercisePreviewStatus").textContent=added?"This exercise is already in today's workout.":"Adds this exercise and opens it ready for your sets.";
  $("previousPreviewExercise").disabled=index<=0;$("nextPreviewExercise").disabled=index>=count-1;
